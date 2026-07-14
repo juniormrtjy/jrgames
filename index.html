@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inventário Solar</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar-wrap">
+        <div class="topbar">
+          <div class="brand-minis" aria-label="Inventário Solar">
+            <span class="game-stat"><span class="pixel-glyph" aria-hidden="true">♥</span></span>
+            <span class="game-stat"><span class="pixel-glyph" aria-hidden="true">●</span>124</span>
+            <span class="pixel-glyph is-plain" aria-hidden="true">⛵</span>
+          </div>
+
+          <nav class="main-nav" aria-label="Navegação principal">
+            <a href="index.html" aria-current="page">Início</a>
+            <a href="explorar.html">Explorar</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+          </nav>
+
+          <div class="top-actions">
+            <button class="icon-button" type="button" aria-label="Notificações">🔔</button>
+            <label class="search-pill">
+              <span aria-hidden="true">⌕</span>
+              <input data-nav-search type="search" placeholder="Buscar...">
+            </label>
+            <a class="icon-button" href="sobre.html" aria-label="Perfil">☺</a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-content">
+            <span class="kicker">☀️ diário de favoritos</span>
+            <h1 class="pixel-title">Inventário Solar</h1>
+            <p class="pixel-subtitle">Jogos, filmes, opiniões e pequenas coisas da vida guardadas em clima de praia pixelada.</p>
+            <div class="hero-actions">
+              <a class="pixel-button" href="explorar.html">Explorar conteúdo</a>
+              <a class="pixel-button alt" href="sobre.html">Conhecer o blog</a>
+            </div>
+            <div class="chip-row" aria-label="Categorias em destaque">
+              <a class="tag-chip" href="explorar.html?q=jogos">🎮 Jogos</a>
+              <a class="tag-chip" href="explorar.html?q=filmes">🍿 Filmes</a>
+              <a class="tag-chip" href="explorar.html?q=vida">🌴 Vida</a>
+              <a class="tag-chip" href="explorar.html?q=opiniões">💬 Opiniões</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="recentes">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title" id="recentes">Posts recentes</h2>
+              <p class="section-copy">Um mural de coisas legais, sem obrigação de caber em uma categoria só.</p>
+            </div>
+            <a class="pixel-button alt" href="explorar.html">Ver todos</a>
+          </div>
+
+          <div class="post-grid">
+            <a class="post-card" href="post-jogos.html" data-card data-category="jogos">
+              <div class="sprite-thumb games">
+                <span class="tag-chip card-badge">🎮 Jogos</span>
+              </div>
+              <div class="post-body">
+                <h3>Os jogos que viram lugar de descanso</h3>
+                <p>Sobre mundos digitais que parecem férias, mesmo quando têm chefões no caminho.</p>
+                <div class="post-meta">
+                  <span class="avatar-line"><span class="avatar">☀</span> Por Vic</span>
+                  <span>8 min</span>
+                </div>
+              </div>
+            </a>
+
+            <a class="post-card" href="post-filmes.html" data-card data-category="filmes">
+              <div class="sprite-thumb movies">
+                <span class="tag-chip card-badge">🍿 Filmes</span>
+              </div>
+              <div class="post-body">
+                <h3>Filmes que ficam passeando na cabeça</h3>
+                <p>Aqueles filmes que terminam, mas continuam abrindo abas mentais por dias.</p>
+                <div class="post-meta">
+                  <span class="avatar-line"><span class="avatar">☀</span> Por Vic</span>
+                  <span>6 min</span>
+                </div>
+              </div>
+            </a>
+
+            <a class="post-card" href="post-vida.html" data-card data-category="vida">
+              <div class="sprite-thumb life">
+                <span class="tag-chip card-badge">🌴 Vida</span>
+              </div>
+              <div class="post-body">
+                <h3>Pequenas rotinas que salvam o dia</h3>
+                <p>Café, lista curta, pausa na janela e outros checkpoints da vida real.</p>
+                <div class="post-meta">
+                  <span class="avatar-line"><span class="avatar">☀</span> Por Vic</span>
+                  <span>5 min</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <section class="feature-band">
+          <div class="feature-layout">
+            <div class="note-panel">
+              <span class="kicker">🧭 manifesto do blog</span>
+              <h2 class="section-title">Um lugar para gostar das coisas sem pedir desculpa.</h2>
+              <p class="section-copy">A ideia aqui é simples: transformar empolgação em texto. Pode ser um jogo antigo, uma cena de filme, uma opinião meio específica ou uma memória pequena que ganhou brilho.</p>
+              <ul class="pixel-list">
+                <li><span class="pixel-glyph">★</span><span>Posts pessoais, leves e opinativos, com cara de diário de aventura.</span></li>
+                <li><span class="pixel-glyph">✦</span><span>Categorias flexíveis para falar de cultura pop e vida cotidiana.</span></li>
+                <li><span class="pixel-glyph">✿</span><span>Visual ensolarado, arredondado e pixelado em todas as páginas.</span></li>
+              </ul>
+            </div>
+            <div class="mini-map" aria-hidden="true"></div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="mais-posts">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title" id="mais-posts">Mais para explorar</h2>
+              <p class="section-copy">Outras prateleiras do inventário, prontas para crescer com novos textos.</p>
+            </div>
+          </div>
+
+          <div class="post-grid">
+            <a class="post-card" href="post-opinioes.html" data-card data-category="opinioes">
+              <div class="sprite-thumb opinion">
+                <span class="tag-chip card-badge">💬 Opiniões</span>
+              </div>
+              <div class="post-body">
+                <h3>Gostar também é um jeito de pensar</h3>
+                <p>Nem toda opinião precisa virar batalha. Às vezes ela só precisa respirar.</p>
+                <div class="post-meta">
+                  <span class="avatar-line"><span class="avatar">☀</span> Por Vic</span>
+                  <span>7 min</span>
+                </div>
+              </div>
+            </a>
+
+            <a class="post-card" href="post-musica.html" data-card data-category="musica">
+              <div class="sprite-thumb music">
+                <span class="tag-chip card-badge">🎧 Música</span>
+              </div>
+              <div class="post-body">
+                <h3>Músicas para caminhar sem pressa</h3>
+                <p>Uma playlist imaginária para quando o mundo precisa diminuir o volume.</p>
+                <div class="post-meta">
+                  <span class="avatar-line"><span class="avatar">☀</span> Por Vic</span>
+                  <span>4 min</span>
+                </div>
+              </div>
+            </a>
+
+            <a class="post-card" href="post-achados.html" data-card data-category="achados">
+              <div class="sprite-thumb finds">
+                <span class="tag-chip card-badge">🏖️ Achados</span>
+              </div>
+              <div class="post-body">
+                <h3>Coisas aleatórias que merecem lugar</h3>
+                <p>Links, ideias, objetos e pequenas obsessões que pediram um cantinho.</p>
+                <div class="post-meta">
+                  <span class="avatar-line"><span class="avatar">☀</span> Por Vic</span>
+                  <span>3 min</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <div class="brand-minis">
+            <span class="pixel-glyph">♥</span>
+            <span class="pixel-glyph">●</span>
+          </div>
+          <div>
+            <h2>Inventário Solar</h2>
+            <p>Um blog pessoal sobre gostar, lembrar e comentar.</p>
+          </div>
+          <div class="socials" aria-label="Redes sociais">
+            <a class="icon-button" href="contato.html" aria-label="Twitter">𝕏</a>
+            <a class="icon-button" href="contato.html" aria-label="Instagram">◎</a>
+            <a class="icon-button" href="contato.html" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <p class="copyright">© 2026 Inventário Solar. Feito com pixels, sol e curiosidade.</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
